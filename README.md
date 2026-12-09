@@ -1,7 +1,7 @@
 # ShopDev
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 6.1.5.
-Actual version of project is: Angular: 22.2.4
+Actual version of project is: Angular: 22.3.2
 
 ## Development server
 
